@@ -135,14 +135,3 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=muyeenulislam&label=Profile%20views&color=0e75b6&style=flat" alt="muyeenulislam" />
 </p>
-
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=muyeenulislam&show_icons=true&locale=en&layout=compact" alt="muyeenulislam" />
-</p>
-```[cite: 1, 2]
-
-### Key Updates Made:
-* **Role & Headline:** Updated your title to **Full Stack Software Engineer | React, Next.js, TypeScript, Node.js** and your current workplace from UniVision to **Paynest**[cite: 1].
-* **Links & Contact:** Updated your portfolio URL to `[https://muyeen.aatron.org](https://muyeen.aatron.org)`[cite: 2], updated your email to `muyeenulislamsakif@gmail.com`[cite: 1], and removed the outdated Google Drive resume link.
-* **Tech Stack Icons:** Added icons for **TypeScript, Vite, Ant Design, GraphQL, Prisma, PostgreSQL, SQL Server, Firebase, AWS, and Azure**[cite: 2], while removing older/unlisted ones (Pug, Sass, Photoshop, Illustrator) to match your current resume[cite: 2].
-* **Selected Projects:** Added a clean showcase section highlighting your projects from the PDF with live links and tech stacks[cite: 2].
